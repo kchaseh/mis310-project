@@ -58,12 +58,13 @@ function generateAllCards() {
             const p2 = document.createElement("p");
             const p3 = document.createElement("p");
             /*adding ids to elements*/
-            li1.setAttribute("id", "li1")
-            a1.setAttribute("id", "a1");
-            img1.setAttribute("id", "img1")
-            p1.setAttribute("id", "p1");
-            p2.setAttribute("id", "p2");
-            p3.setAttribute("id", "p3");
+            li1.setAttribute("id", "li." + i)
+            a1.setAttribute("id", "a." + i);
+            img1.setAttribute("id", "img." + i)
+            p1.setAttribute("id", "p1." + i);
+            p2.setAttribute("id", "p2." + i);
+            p3.setAttribute("id", "p3." + i);
+            li1.setAttribute("class", "listCardClassLi")
 
             const ulElement = document.getElementById("modCardsUl");
             ulElement.appendChild(li1);
