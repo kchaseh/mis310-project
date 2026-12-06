@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -43,7 +45,7 @@
         <button class="qStartClass" id="qStartid" alt="button with text Click Here to Start the Questionnaire">Click Here to Start the Questionnaire</button>
 
         <dialog class="q1class" id="q1id">
-            <p>Do you want more cars other than the default cars in the game?</p>
+            
             
             <div class="radioDiv">
                 <input type="radio" class="rInput" id="rInput1" value="Yes" name="qAnswer">
@@ -52,11 +54,15 @@
                 <input type="radio" class="rInput" id="rInput2" value="No" name="qAnswer">
                 <label for="rInput2">No</label>
 
-                <input type="radio" class="rInput" id="rInput3" value="No" name="qAnswer">
-                <label for="rInput3">I dont care</label>
             </div>
             
             <button class="qNextClass" id="qNextid">Next</button>
         </dialog>
+        <section id="qResultsid" hidden>
+        <h2 tabindex="-1">Your recommended mods</h2>
+        <p role="status"></p>
+        <ul id="qResultsListid"></ul>
+        </section>
     </body>
 </html>
+

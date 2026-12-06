@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <link rel="stylesheet" href="styles.css">
-        <script src="fetch.js" defer></script>
+        <script src="fetchForIndex.js" defer></script>
         <meta charset="UTF-8">
         <title>
             PZ Enhancer
@@ -22,17 +22,12 @@
                     <a href="list.html" class="navButton" alt="Navigate to mod list sub page" tabindex="0"> Mod List</a>
                 </li>
                 <li>
-                    <a href="creator.html" class="navButton" alt="Navigate to creator sub page" tabindex="0"> Create </a>
-                </li>
-                <li>
                     <a href="tutorial.html" class="navButton" alt="Navigate to tutorials sub page" tabindex="0"> Tutorials </a>
                 </li>
                 <li>
                     <a href="about.html" class="navButton" alt="Navigate to the about sub page" tabindex="0"> About </a>
                 </li>
-                <li>
-                    <a href="jsjsonPractice.html" class="navButton" alt="Navigate to the about sub page" tabindex="0"> JSPractice </a>
-                </li>
+                
                 <li>
                     <form class="searchBar" method="post" action="https://miswebapps.uncw.edu/mis310/form-submit.aspx">
                         <input type="search" name="search" id="search" placeholder="Search Mods" alt="search bar, input text for search" tabindex="0">
@@ -45,81 +40,14 @@
         <div class="homeGrid">
             <div class="featuredBox" style="grid-area: box-1">
                 <h6>Featured Mods</h6>
-                <ul>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3800858172">
-                        
-                        <p>Vehicle Armor Crafting</p>
-                        <img src="https://images.steamusercontent.com/ugc/12958559004751687701/8EFC1AA5D6D4D0F79D28A2D683582C6ADCDCA2C8/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="sedan with improvised steel armor on the hood and trunk">
-                        <p>Creator: sugar_mama_</p>
-                        <p>Allows players to craft improvised armor on vehicles.</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3661336777">
-                        
-                        <p>Horse Mod</p>
-                        <img src="https://images.steamusercontent.com/ugc/14227768762434406528/476A19886D4D84F874D840A222FC0E429E283268/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="silhouette of a cowboy riding horse in front of the sun">
-                        <p>Creator: RedChili, Chuckleberry Finn...</p>
-                        <p>Introduces rideable horses.</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3760450908">
-
-                        <p>Immersive Searching</p>
-                        <img src="https://images.steamusercontent.com/ugc/10731684822569921835/3BCB1139312738DD4A5563D29F05D87DF1F43D29/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="white magnifier with bold immersive searching text in front of a black background">
-                        <p>Creator: キツネユキ</p>
-                        <p>Overhauls looting mechanics.</p>
-                        </a>
-                    </li>
+                <ul id="FeaturedUl">
+                    
                 </ul>
             </div>
             <div class="popModBox" style="grid-area: box-2">
                 <h6>Popular Mods</h6>
-                <ul>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3800858172">
-                        <!--
-                        <img src="">-->
-                        <p>Vehicle Armor Crafting</p>
-                        <p>Creator: sugar_mama_</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3661336777">
-                        <!--
-                        <img src="">-->
-                        <p>Horse Mod</p>
-                        <p>Creator: RedChili, Chuckleberry Finn...</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3412105017">
-                        <!--
-                        <img src="">-->
-                        <p>Project Seasons</p>
-                        <p>Creator: DRAGO1212</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3760450908">
-                        <!--
-                        <img src=>-->
-                        <p>Immersive Searching</p>
-                        <p>Creator: キツネユキ</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a tabindex="0" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3670064951">
-                        <!--
-                        <img src="">-->
-                        <p>Campers!</p>
-                        <p>Creator: KI5</p>
-                        </a>
-                    </li>
-                </ul>
-            </div>
+                <ul id="popularUl"></ul>
+                </div>
             <div class="popCatBox" style="grid-area: box-3">
                 <h6>Popular Categories</h6>
                 <ul>
@@ -206,9 +134,6 @@
                         </a>
                     </li>
                 </ul>
-            </div>
-            <div class="creatorBox" style="grid-area: box-5">
-                <a tabindex="0" href="creator.html" class="inputQuestions"> Answer questions and I will make a mod list for you! <button type="button"> Click Here </button> </a>
             </div>
         </div>
 
