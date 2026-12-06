@@ -24,9 +24,6 @@
                     <a href="list.html" class="navButton"> Mod List</a>
                 </li>
                 <li>
-                    <a href="creator.html" class="navButton"> Create </a>
-                </li>
-                <li>
                     <a href="tutorial.html" class="navButton"> Tutorials </a>
                 </li>
                 <li>
@@ -53,14 +50,18 @@
 
         </div>
         <div class="categoryBox" style="grid-area: box-3">
-            <a href="creator.html" class="inputQuestions"> Questionnaire <button type="button"> Click Here </button> </a>
-            <a href="https://steamcommunity.com/workshop/"> <br>Steam Workshop </a>
-            <a href="https://store.steampowered.com/login/"> <br>Login to Steam</a>
-            <p>Realism</p>
-            <p>Vehicles</p>
-            <p>Consumables</p>
-            <p>Story</p>                
-            <p>Zombies</p>
+            <label for="categoryFilter">Filter by category</label>
+
+        <select id="categoryFilter">
+            <option value="All">All mods</option>
+            <option value="Vehicles">Vehicles</option>
+            <option value="Realism">Realism</option>
+            <option value="Interface">Interface</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Cooking">Cooking</option>
+            <option value="Audio">Audio</option>
+            <option value="Zombies">Zombies</option>
+        </select>
         </div>
             <div class="modCards" style="grid-area: box-4">
                 <ul id="modCardsUl">
