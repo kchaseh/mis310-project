@@ -22,8 +22,8 @@ function generateFeaturedCards () {
             const ulElement = document.getElementById("FeaturedUl");
             ulElement.appendChild(li1);
             li1.appendChild(a1);
-            a1.appendChild(img1);
             a1.appendChild(p1);
+            a1.appendChild(img1);
             a1.appendChild(p2);
             a1.appendChild(p3);
             /*pulling mod information from json and adding them*/
