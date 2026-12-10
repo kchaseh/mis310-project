@@ -123,7 +123,11 @@ nav ul {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: 2px solid white;
+}
+.indicatorBox p {
+    text-align: center;
+    font-size: 25px;
+    margin: 0;
 }
 .sortBox {
     border-radius: 5px;
@@ -132,7 +136,6 @@ nav ul {
     align-items: center;
     justify-items: center;
     justify-content: space-between;
-    border: 2px solid white;
 }
 .categoryBox {
     display: flex;
