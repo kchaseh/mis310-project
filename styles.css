@@ -314,10 +314,21 @@ nav ul {
 }
 /*about page content styles*/
 .aboutContent {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 680px;
+    margin: 20px auto;
+    padding: 24px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 8px;
     text-align: center;
+
+    background-color: #363636;
+    border: 1px solid #b8b8b8;
+    border-radius: 2px;
 }
 .aboutContent h2 {
     font-size: 25px;
