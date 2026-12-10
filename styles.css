@@ -212,7 +212,7 @@ nav ul {
     margin: 0px;
 }
 .modCards ul li a p:first-of-type {
-    font-style: bold;
+    font-weight: bold;
 }
 /*Main page Grid*/
 .homeGrid {
